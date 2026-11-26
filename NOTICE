@@ -1,0 +1,20 @@
+handoff-plan
+
+This project contains a modified version of skills/writing-plans/SKILL.md
+from https://github.com/obra/superpowers (Jesse Vincent), licensed under the
+MIT License (see LICENSE). Source revision:
+22f0b463e7a5e579904dd6211a520321035526f7.
+
+Modified by Rayen Kamta / GeeksDoByte (Rayen@geeksdobyte.com), 2026.
+
+Changes: renamed to handoff-plan; rewrote as a shorter, self-contained
+SKILL.md (about half the length); removed dependencies on other superpowers
+skills (using-git-worktrees, subagent-driven-development, executing-plans)
+and the announce-at-start line; reorganized the content into a six-step flow
+(scope, files, tasks, write, self-review, hand off); merged "Plan Document
+Header" and "Task Structure" into one compact template with a single
+checkbox-step example; renamed Interfaces Consumes/Produces to Uses/Provides
+and Review Focus to Risk list; condensed "What a Step Contains" into a table
+plus a gap-vs-transcript rule; shortened the execution handoff to two
+options without fixed scripted prompts; changed the default save path to
+docs/plans/.
